@@ -1,0 +1,13 @@
+{
+  "name": "dreame-svitlobot-monitor",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env main.mjs",
+    "dev": "node --env-file=.env --watch main.mjs"
+  },
+  "dependencies": {
+    "node-dreame": "^0.5.0"
+  }
+}
